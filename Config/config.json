@@ -1,7 +1,7 @@
 {
     "moderators": ["discordId1", "discordId2"],
   "discord": {
-    "bUseDiscordBot": true,
+    "bUseDiscordBot": false,
     "bot_token": "",
     "bEnableInGamePlayerCount": true
   },
@@ -20,7 +20,9 @@
 
     "//": "If you want to use the backend on reboot, leave 3551 as the port",
     "port": 3551, 
-    
+    "//": "For XMPP and else",
+    "ip": "127.0.0.1",
+
     "Api": {
       "bApiKey": "ur-api-key",
       "reasons": {
@@ -30,7 +32,7 @@
     },
 
     "Website": {
-      "bUseWebsite": true,
+      "bUseWebsite": false,
       "clientId": "your-client-id-here",
       "clientSecret": "your-client-secret-here",
       "redirectUri": "http://127.0.0.1:${websiteport}/oauth2/callback",
@@ -46,8 +48,8 @@
     "bBattlePassSeason": 2,
 
     "//": "For 'bVersionJoinable' you can set a season that is also `9.10` and not just `9`",
-    "bEnableOnlyOneVersionJoinable": false,
-    "bVersionJoinable": 2,
+    "bEnableOnlyOneVersionJoinable": true,
+    "bVersionJoinable": 28.30,
 
     "//": "If 'bUseAutoRotate' is enabled it will automatically rotate the item shop using the time you put in 'bRotateTime', you can select the season limit with 'bSeasonLimit' (please only do up to season 10, it might be a bit broken after!), 'bRotateTime' means what time the shop rotates (it is UTC and uses the 24 hour clock, not 12 hour), for 'bItemShopWebhook' you have to generate a webhook to your item shop channel and put the link here, you can select how many cosmetics are in daily: 'bDailyItemsAmount' and featured: 'bFeaturedItemsAmount'",
     "bUseAutoRotate": true,

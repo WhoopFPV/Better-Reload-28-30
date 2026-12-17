@@ -110,7 +110,8 @@ mongoose.connection.on("error", err => {
     throw err;
 });
 
-app.use(rateLimit({ windowMs: 0.5 * 60 * 1000, max: 55 }));
+const rl = rateLimit({ windowMs: 0.5 * 60 * 1000, max: 55 });
+app.use("/api/launcher/login", rl);
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
@@ -131,8 +132,7 @@ fs.readdirSync("./Api").forEach(fileName => {
 });
 
 app.get("/unknown", (req, res) => {
-    log.debug('GET /unknown endpoint called');
-    res.json({ msg: "Reload Backend - Made by Burlone" });
+    res.send("hey, made by whoop, dark, credits to benzi for base");
 });
 
 let server;
